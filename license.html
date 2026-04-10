@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Driver License Sample</title>
+
+<style>
+    body {
+        background: #e6e6e6;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .license {
+        width: 520px;
+        height: 300px;
+        background: #ffffff;
+        margin: 40px auto;
+        border-radius: 14px;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Top bar */
+    .top {
+        background: #1f78b4;
+        color: white;
+        text-align: center;
+        padding: 12px;
+        font-size: 22px;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+
+    .content {
+        display: flex;
+        padding: 14px;
+        gap: 14px;
+    }
+
+    /* Photo section */
+    .photo {
+        width: 130px;
+        height: 160px;
+        background: #d9ecff;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+        color: #555;
+        border: 1px solid #aaa;
+    }
+
+    /* Info section */
+    .info {
+        flex: 1;
+        font-size: 14px;
+    }
+
+    .info p {
+        margin: 6px 0;
+    }
+
+    .info span {
+        color: #1f78b4;
+        font-weight: bold;
+        width: 50px;
+        display: inline-block;
+    }
+
+    .name {
+        font-size: 18px;
+        font-weight: bold;
+        margin: 6px 0 10px;
+    }
+
+    /* Right side */
+    .right {
+        width: 120px;
+        font-size: 14px;
+    }
+
+    .right p {
+        margin: 6px 0;
+    }
+
+    .hologram {
+        width: 100%;
+        height: 40px;
+        background: linear-gradient(45deg, #9fd3ff, #f0c3ff, #b0ffd8);
+        border-radius: 6px;
+        margin-top: 6px;
+    }
+
+    /* Barcode mock */
+    .barcode {
+        margin: 8px 14px;
+        height: 35px;
+        background:linear-gradient(
+            90deg,
+            #000,
+            #000 2px,
+            #fff 2px,
+            #fff 4px
+        );
+    }
+
+    /* Signature */
+    .signature {
+        position: absolute;
+        bottom: 48px;
+        left: 20px;
+        font-family: cursive;
+        font-size: 18px;
+    }
+
+    /* Donor */
+    .donor {
+        position: absolute;
+        bottom: 48px;
+        right: 20px;
+        font-size: 14px;
+    }
+
+    /* Watermark */
+    .watermark {
+        position: absolute;
+        top: 110px;
+        left: 140px;
+        font-size: 42px;
+        color: rgba(0,0,0,0.12);
+        transform: rotate(-25deg);
+        font-weight: bold;
+        pointer-events: none;
+    }
+
+    /* Footer note */
+    .note {
+        position: absolute;
+        bottom: 8px;
+        width: 100%;
+        text-align: center;
+        font-size: 10px;
+        color: #555;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="license">
+
+    <div class="top">DRIVER LICENSE</div>
+
+    <div class="content">
+        <div class="photo">PHOTO</div>
+
+        <div class="info">
+            <p><strong>ID:</strong> 75643789-005</p>
+            <div class="name">Ruhi Teerth</div>
+
+            <p><span>DOB</span> 21.05.2006</p>
+            <p><span>SEX</span> F</p>
+            <p><span>CLASS</span> B</p>
+        </div>
+
+        <div class="right">
+            <p><span>ISS</span> 12.03.2012</p>
+            <p><span>EXP</span> 12.08.2020</p>
+            <div class="hologram"></div>
+        </div>
+    </div>
+
+
+    <div class="signature">Ruhi</div>
+    <div class="donor">DONOR ●</div>
+
+
+</div>
+
+</body>
+</html>
+
